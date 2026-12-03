@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:23:55.403243",
+  "generated_at": "2026-12-03T15:21:36.993780",
   "alerts": [
     {
       "id": 310,
@@ -10,7 +10,7 @@
       "limit_price": 12.36,
       "stop_price": 0.01,
       "take_price": 42.6367558225729,
-      "status": "novo",
+      "status": "expirado",
       "extra_json": "{\"atr\": 4.102234124935176, \"atr_pct\": 0.345596812509317, \"variant\": \"trend_breakout\", \"as_of\": \"2026-11-30 00:00:00\", \"recomendacao\": \"Ordem LIMITADA de compra a R$ 12.36. Assim que executada, cadastre no homebroker uma ordem STOP de venda a R$ 0.01 (protecao) e, se possivel, um take-profit (OCO) a R$ 42.64.\"}"
     },
     {
@@ -22,7 +22,7 @@
       "limit_price": 17.23,
       "stop_price": 0.01,
       "take_price": 73.94792297455001,
-      "status": "novo",
+      "status": "expirado",
       "extra_json": "{\"atr\": 7.685056467814351, \"atr_pct\": 0.47118680070234525, \"variant\": \"trend_breakout\", \"as_of\": \"2026-11-27 00:00:00\", \"recomendacao\": \"Ordem LIMITADA de compra a R$ 17.23. Assim que executada, cadastre no homebroker uma ordem STOP de venda a R$ 0.01 (protecao) e, se possivel, um take-profit (OCO) a R$ 73.95.\"}"
     },
     {
