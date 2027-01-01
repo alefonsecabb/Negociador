@@ -1,6 +1,18 @@
 {
-  "generated_at": "2027-01-01T01:28:33.511315",
+  "generated_at": "2027-01-01T20:35:58.111379",
   "alerts": [
+    {
+      "id": 312,
+      "created_at": "2027-01-01 20:35:53",
+      "ticker": "MBRF3",
+      "alert_type": "ENTRADA",
+      "reference_price": 19.81999969482422,
+      "limit_price": 20.72,
+      "stop_price": 0.01,
+      "take_price": 76.19905990327797,
+      "status": "novo",
+      "extra_json": "{\"atr\": 7.517208027793834, \"atr_pct\": 0.3792738720251783, \"variant\": \"trend_breakout\", \"as_of\": \"2026-12-30 00:00:00\", \"recomendacao\": \"Ordem LIMITADA de compra a R$ 20.72. Assim que executada, cadastre no homebroker uma ordem STOP de venda a R$ 0.01 (protecao) e, se possivel, um take-profit (OCO) a R$ 76.20.\"}"
+    },
     {
       "id": 311,
       "created_at": "2026-12-30 19:57:17",
@@ -10,7 +22,7 @@
       "limit_price": 20.74,
       "stop_price": 0.01,
       "take_price": 76.21906036104164,
-      "status": "novo",
+      "status": "expirado",
       "extra_json": "{\"atr\": 7.517208027793834, \"atr_pct\": 0.37889153074493825, \"variant\": \"trend_breakout\", \"as_of\": \"2026-12-30 00:00:00\", \"recomendacao\": \"Ordem LIMITADA de compra a R$ 20.74. Assim que executada, cadastre no homebroker uma ordem STOP de venda a R$ 0.01 (protecao) e, se possivel, um take-profit (OCO) a R$ 76.22.\"}"
     },
     {
